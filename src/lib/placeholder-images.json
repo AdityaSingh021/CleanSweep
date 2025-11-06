@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "messy-bathroom",
+      "description": "A messy bathroom with items on the counter.",
+      "imageUrl": "https://images.unsplash.com/photo-1723516138236-8f504598b887?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZXNzeSUyMGJhdGhyb29tfGVufDB8fHx8MTc2MjExNTE3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "messy bathroom"
+    },
+    {
+      "id": "clean-room",
+      "description": "A clean and tidy living room.",
+      "imageUrl": "https://images.unsplash.com/photo-1569852573858-03c9e2877792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjbGVhbiUyMHJvb218ZW58MHx8fHwxNzYyMjIwNTIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clean room"
+    }
+  ]
+}
